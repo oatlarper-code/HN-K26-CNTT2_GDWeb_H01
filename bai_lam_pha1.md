@@ -3,7 +3,7 @@
 - **Mã đề:** 07
 - **Họ tên:** Nguyễn Hoàng Minh Phúc
 - **Lớp:** CNTT2
-- **Link repository:**
+- **Link repository:** (https://github.com/oatlarper-code/HN-K26-CNTT2_GDWeb_H01)[Pha 1]
 - **Hệ điều hành (Windows/macOS):** Windows
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):** Chrome
 
