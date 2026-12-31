@@ -3,7 +3,7 @@
 - **Mã đề:** 07
 - **Họ tên:** Nguyễn Hoàng Minh Phúc
 - **Lớp:** CNTT2
-- **Link repository:**
+- **Link repository:** [Pha2](https://github.com/oatlarper-code/HN-K26-CNTT2_GDWeb_H01/edit/main/bai_lam_pha2.md)
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** [Link trò chuyện](https://share.gemini.google/JVRka4TRWjI5)
 
